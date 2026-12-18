@@ -12,7 +12,7 @@ A self-contained ROS 2 Jazzy package demonstrating autonomous SLAM-mapped naviga
 ```bash
 # 1. Clone into your ROS 2 workspace
 cd ~/ros2_ws/src
-git clone [https://github.com/sameernaeem24/ros2-autonomous-navigation.git](https://github.com/sameernaeem24/ros2-autonomous-navigation.git)
+git clone https://github.com/sameernaeem24/ros2-autonomous-navigation.git
 
 # 2. Build the package
 cd ~/ros2_ws
