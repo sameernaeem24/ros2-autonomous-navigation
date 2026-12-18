@@ -2,6 +2,14 @@
 
 A self-contained ROS 2 Jazzy package demonstrating autonomous SLAM-mapped navigation, continuous waypoint patrol, and automatic Nav2 lifecycle recovery using **TurtleBot3**, **Gazebo Sim**, and **Nav2**.
 
+## Demo
+*(8x speed)*
+
+
+
+https://github.com/user-attachments/assets/d8ecc207-0b4c-4151-ac71-2908a00c1c7b
+
+
 ## Features
 - **One-command launch** (`autonav_demo.launch.py`) bringing up Gazebo, Nav2, RViz2, a lifecycle watchdog, and the patrol node together.
 - **Self-healing watchdog** (`nav2_keepalive.py`) that monitors `amcl` and `bt_navigator` and automatically resumes them if Nav2 stalls inactive during startup.
@@ -21,3 +29,4 @@ source install/setup.bash
 
 # 3. Launch everything with one command
 ros2 launch tb3_autonav_capstone autonav_demo.launch.py
+```
